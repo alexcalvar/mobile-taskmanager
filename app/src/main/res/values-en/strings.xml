@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Task Manager</string>
+
+    <string name="title_task_list">Task List</string>
+    <string name="empty_list_message">No tasks available. Press + to add one!</string>
+
+    <string name="label_title">Title</string>
+    <string name="label_description">Description</string>
+    <string name="label_category">Category</string>
+    <string name="label_due_date">Due Date</string>
+    <string name="label_completed">Completed</string>
+    <string name="hint_date_format">dd/MM/yyyy</string>
+    <string name="select_due_date">Select due date</string>
+
+    <string name="title_new_task">New Task</string>
+    <string name="title_edit_task">Edit Task</string>
+    <string name="title_task_details">Task Details</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="msg_delete_title">Delete Task</string>
+    <string name="msg_delete_confirm">Are you sure you want to delete this task?</string>
+    <string name="msg_task_created">Task created successfully</string>
+    <string name="msg_task_updated">Task updated successfully</string>
+    <string name="error_title_required">Title is required</string>
+
+</resources>

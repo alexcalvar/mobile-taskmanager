@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/taskListFragment">
+
+    <fragment
+        android:id="@+id/taskListFragment"
+        android:name="esei.uvigo.taskcontroller.Fragment.TaskListFragment"
+        tools:layout="@layout/fragment_task_list">
+
+        <action
+            android:id="@+id/action_TaskListFragment_to_TaskFormFragment"
+            app:destination="@id/taskFormFragment" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/taskFormFragment"
+        android:name="esei.uvigo.taskcontroller.Fragment.TaskFormFragment"
+        android:label="Añadir tarea"
+        tools:layout="@layout/fragment_task_form">
+
+        <argument
+            android:name="taskId"
+            app:argType="long"
+            android:defaultValue="0L" />
+    </dialog>
+
+</navigation>

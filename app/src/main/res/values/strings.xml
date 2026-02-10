@@ -1,0 +1,34 @@
+<resources>
+
+        <string name="app_name">Gestor de Tareas</string>
+
+        <string name="title_task_list">Lista de Tareas</string>
+        <string name="empty_list_message">No hay tareas. ¡Pulsa + para crear una!</string>
+
+        <string name="label_title">Título</string>
+        <string name="label_description">Descripción</string>
+        <string name="label_category">Categoría</string>
+        <string name="label_due_date">Fecha límite</string>
+        <string name="label_completed">Completada</string>
+        <string name="hint_date_format">dd/MM/yyyy</string>
+        <string name="select_due_date">Selecciona fecha limite</string>
+
+
+        <string name="title_new_task">Nueva Tarea</string>
+        <string name="title_edit_task">Editar Tarea</string>
+        <string name="title_task_details">Detalles Tarea</string>
+
+        <string name="action_save">Guardar</string>
+        <string name="action_edit">Editar</string>
+        <string name="action_delete">Eliminar</string>
+        <string name="action_cancel">Cancelar</string>
+
+        <string name="msg_delete_title">Eliminar Tarea</string>
+        <string name="msg_delete_confirm">¿Estás seguro de que quieres eliminar esta tarea?</string>
+        <string name="msg_task_created">Tarea creada correctamente</string>
+        <string name="msg_task_updated">Tarea actualizada correctamente</string>
+        <string name="error_title_required">El título es obligatorio</string>
+
+
+
+</resources>

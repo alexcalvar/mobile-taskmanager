@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Elemento del menú para "Editar" -->
+    <item
+        android:id="@+id/action_edit_task"
+        android:title="Editar"
+        android:icon="@android:drawable/ic_menu_edit"
+        app:showAsAction="ifRoom" />
+
+    <!-- Elemento del menú para "Eliminar" -->
+    <item
+        android:id="@+id/action_delete_task"
+        android:icon="@android:drawable/ic_menu_delete"
+        android:title="Eliminar"
+        app:showAsAction="ifRoom" />
+</menu>

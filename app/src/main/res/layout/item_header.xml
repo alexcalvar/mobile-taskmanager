@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+        <variable
+            name="header"
+            type="esei.uvigo.taskcontroller.TaskListItem.Header" />
+    </data>
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        >
+    <TextView
+        android:id="@+id/headerText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:paddingStart="@dimen/spacing_large"
+        android:paddingEnd="@dimen/spacing_large"
+        android:paddingTop="@dimen/spacing_small"
+        android:paddingBottom="@dimen/spacing_small"
+        android:text="@{header.category.name}"
+        android:textColor="?attr/colorOnPrimary"
+        android:textAllCaps="true"
+        android:elevation="4dp"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+         />
+    </com.google.android.material.card.MaterialCardView>
+</layout>
